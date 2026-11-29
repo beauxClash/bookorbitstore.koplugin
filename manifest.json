@@ -1,0 +1,28 @@
+{
+  "schema_version": "1",
+  "repo": {
+    "id": "bookorbitstore-koplugin",
+    "name": "Store for BookOrbit",
+    "url": "https://raw.githubusercontent.com/beauxClash/bookorbitstore.koplugin/main"
+  },
+  "packages": [
+    {
+      "id": "bookorbitstore",
+      "name": "Store for BookOrbit",
+      "version": "0.0.0",
+      "description": "Your BookOrbit library as a book store: shelves of covers, book pages, downloads, and book requests from the device. Works inside launchers like ZenUI. Unofficial.",
+      "author": "beauxClash",
+      "category": "utility",
+      "platforms": [
+        "koreader"
+      ],
+      "dependencies": [],
+      "published_at": "",
+      "source": "https://github.com/beauxClash/bookorbitstore.koplugin",
+      "source_type": "release",
+      "source_asset": "",
+      "versions_url": "versions.json",
+      "size": "0"
+    }
+  ]
+}
